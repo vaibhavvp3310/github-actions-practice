@@ -1,0 +1,30 @@
+name: cicd
+
+on: 
+  workflow_dispatch:
+
+jobs:
+  checkout-code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: cloaning code from github
+        run: echo "cloaning code"
+  
+  build:  
+    runs-on: ubuntu-latest
+    steps:
+      - name: building docker image
+        run: echo "docker image build command"
+
+  test:
+    runs-on: testing docker image
+    steps:
+      - name: testing image
+        run: echo "testing image"
+
+  push: 
+    runs-on: ubuntu-latest
+    steps:
+      - name: pushing image to dockerhub
+        run: echo "pushing image to dockerhub"
+  

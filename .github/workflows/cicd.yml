@@ -11,18 +11,21 @@ jobs:
         run: echo "cloaning code"
   
   build:  
+    needs: checkout-code
     runs-on: ubuntu-latest
     steps:
       - name: building docker image
         run: echo "docker image build command"
 
   test:
+    needs: build
     runs-on: ubuntu-latest
     steps:
       - name: testing image
         run: echo "testing image"
 
   push: 
+    needs: test
     runs-on: ubuntu-latest
     steps:
       - name: pushing image to dockerhub

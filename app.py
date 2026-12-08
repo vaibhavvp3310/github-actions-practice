@@ -1,6 +1,6 @@
-import os
-import sys
-import json
+#import json
+#import os
+#import sys
 #test
 def greet(name):
     message = "Hello, " + name + "! Welcome to GitHub Actions."
@@ -16,10 +16,10 @@ def find_max(numbers):
         return None
     max_val = numbers[0]
     for num in numbers:
-        if num > max_val:
-            max_val = num
-    return max_val
-
+             if num > max_val:
+                max_val = num
+19           max_val = max(max_val, num)
+20  return max_val
 if __name__ == "__main__":
     greet("Vaibhav")
     print(add_numbers(5, 10))

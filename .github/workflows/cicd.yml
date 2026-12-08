@@ -17,7 +17,7 @@ jobs:
         run: echo "docker image build command"
 
   test:
-    runs-on: testing docker image
+    runs-on: ubuntu-latest
     steps:
       - name: testing image
         run: echo "testing image"

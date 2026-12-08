@@ -1,0 +1,13 @@
+name: hello
+
+on:
+  workflow_dispatch:
+
+jobs:
+  print-hello:
+    runs-on: 
+      ubuntu-latest
+    steps:
+      - name : print hello everyone message
+        run: echo "hello everyone"
+    

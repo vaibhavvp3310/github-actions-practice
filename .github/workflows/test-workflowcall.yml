@@ -1,0 +1,14 @@
+name: triggering workflowcall
+
+on: 
+  push:
+    branches: ['main']
+
+jobs:
+  trigger-reusable-workflow:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: ./.github/workflow/reusable-workflow.yml
+        with:
+          python-version: '3.12'

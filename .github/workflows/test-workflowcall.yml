@@ -6,9 +6,6 @@ on:
 
 jobs:
   trigger-reusable-workflow:
-    runs-on: ubuntu-latest
-
-    steps:
-      - uses: ./.github/workflow/reusable-workflow.yml
-        with:
-          python-version: '3.12'
+    uses: vaibhavvp3310/Github-actions-lab/.github/workflows/reusable-workflow.yml@main
+    with: 
+      python-version: '3.12'

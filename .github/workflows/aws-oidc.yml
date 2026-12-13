@@ -1,0 +1,21 @@
+name: AWS OIDC Check
+
+on:
+  workflow_dispatch:      # lets you run it manually from the Actions tab
+
+permissions:
+  id-token: write         # REQUIRED: allows the job to request an OIDC token
+  contents: read          # default read access to the repo
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::ACCOUNT_ID:role/github-oidc-lab-role
+          aws-region: ca-central-1
+
+      - name: Who am I in AWS?
+        run: aws sts get-caller-identity

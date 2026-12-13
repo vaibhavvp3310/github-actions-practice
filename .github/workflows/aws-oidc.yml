@@ -14,7 +14,7 @@ jobs:
       - name: Configure AWS credentials
         uses: aws-actions/configure-aws-credentials@v4
         with:
-          role-to-assume: arn:aws:iam::ACCOUNT_ID:role/github-oidc-lab-role
+          role-to-assume: arn:aws:iam::949185034072:role/github-oidc-lab-role
           aws-region: ca-central-1
 
       - name: Who am I in AWS?
